@@ -1,0 +1,13 @@
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+minimal_mistakes_skin: "sunrise"
+
+title: "Abena | Cybersecurity Portfolio"
+description: "Security engineering, infrastructure security and applied AI."
+url: "https://darkoabena.github.io"
+baseurl: ""
+
+markdown: kramdown
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache

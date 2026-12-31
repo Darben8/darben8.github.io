@@ -142,3 +142,128 @@ $global-font-family: -apple-system, BlinkMacSystemFont,
     grid-template-columns: 1fr;
   }
 }
+
+/* Individual project brief */
+
+.project-brief {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.project-back {
+  display: inline-block;
+  font-size: 0.8rem;
+  color: #862E38;
+  margin-bottom: 1rem;
+  text-decoration: none;
+}
+
+.project-meta {
+  color: #862E38;
+  font-size: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.project-summary {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #3A2316;
+  margin-bottom: 1.2rem;
+}
+
+/* Technology stack */
+
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.tech-stack span {
+  background: rgba(58, 35, 22, 0.06);
+  color: #3A2316;
+  padding: 0.3rem 0.65rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+}
+
+/* Resource buttons */
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-bottom: 2rem;
+}
+
+.project-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid #862E38;
+  border-radius: 4px;
+  padding: 0.5rem 0.9rem;
+  color: #862E38;
+  text-decoration: none;
+  font-size: 0.8rem;
+}
+
+.project-actions a:hover {
+  background: #862E38;
+  color: #FAF7EC;
+}
+
+/* Highlight cards */
+
+.project-highlights {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit, minmax(140px, 1fr)
+  );
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.highlight-card {
+  background: rgba(58, 35, 22, 0.04);
+  border-radius: 5px;
+  padding: 1.2rem;
+  border-top: 3px solid #862E38;
+}
+
+.highlight-card strong {
+  display: block;
+  font-size: 1.8rem;
+  color: #862E38;
+  font-family: Georgia, serif;
+}
+
+.highlight-card span {
+  display: block;
+  font-size: 0.75rem;
+  color: #3A2316;
+  margin-top: 0.4rem;
+}
+
+/* Project content */
+
+.project-content h2 {
+  margin-top: 2rem;
+}
+
+.project-content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.5rem auto;
+  border-radius: 5px;
+}
+
+/* Mobile styling */
+
+@media (max-width: 600px) {
+  .project-highlights {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,10 +1,9 @@
 ---
 title: "Projects"
-layout: collection
 permalink: /projects/
-collection: projects
-entries_layout: list
+layout: projects
 author_profile: false
+classes: wide
 ---
 
-Projects I've worked on
+A collection of things I've built, investigated and experimented with across cybersecurity and AI.

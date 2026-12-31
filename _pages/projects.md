@@ -1,7 +1,9 @@
 ---
 title: "Projects"
-layout: single
+layout: collection
 permalink: /projects/
+collection: projects
+entries_layout: list
 author_profile: false
 ---
 

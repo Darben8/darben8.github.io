@@ -1,0 +1,69 @@
+---
+layout: single
+---
+
+<div class="project-brief">
+
+  <a class="project-back" href="{{ '/projects/' | relative_url }}">
+    &larr; All projects
+  </a>
+
+  <div class="project-meta">
+    {{ page.domain }}
+    {% if page.project_date %}
+      &middot;
+      {{ page.project_date | append: "-01" | date: "%B %Y" }}
+    {% endif %}
+  </div>
+
+  <p class="project-summary">{{ page.excerpt }}</p>
+
+  {% if page.technologies %}
+    <div class="tech-stack">
+      {% for technology in page.technologies %}
+        <span>{{ technology }}</span>
+      {% endfor %}
+    </div>
+  {% endif %}
+
+  <div class="project-actions">
+
+    {% if page.github_url %}
+      <a href="{{ page.github_url }}">
+        <i class="fab fa-github"></i>
+        Source code
+      </a>
+    {% endif %}
+
+    {% if page.article_url %}
+      <a href="{{ page.article_url }}">
+        <i class="fas fa-book-open"></i>
+        Read article
+      </a>
+    {% endif %}
+
+    {% if page.demo_url %}
+      <a href="{{ page.demo_url }}">
+        <i class="fas fa-external-link-alt"></i>
+        Demo
+      </a>
+    {% endif %}
+
+  </div>
+
+  {% if page.highlights %}
+    <div class="project-highlights">
+      {% for highlight in page.highlights %}
+        <div class="highlight-card">
+          <strong>{{ highlight.value }}</strong>
+          <span>{{ highlight.label }}</span>
+        </div>
+      {% endfor %}
+    </div>
+  {% endif %}
+
+  <div class="project-content">
+    {{ content }}
+  </div>
+
+</div>

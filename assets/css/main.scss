@@ -267,3 +267,15 @@ $global-font-family: -apple-system, BlinkMacSystemFont,
     grid-template-columns: 1fr;
   }
 }
+
+/* Security domain heading icons */
+.project-domain-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+.project-domain-heading i {
+  color: #862E38;
+  font-size: 0.9em;
+  flex-shrink: 0;
+}

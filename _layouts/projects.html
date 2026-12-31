@@ -1,0 +1,69 @@
+---
+layout: single
+---
+
+{{ content }}
+
+{% assign domains = "Security Operations & Detection|Security & Infrastructure Engineering|AI Security & Automation|Security Architecture & Governance" | split: "|" %}
+
+<div class="project-domain-nav">
+  {% for domain in domains %}
+    {% assign projects = site.projects | where: "domain", domain %}
+    {% if projects.size > 0 %}
+      <a href="#{{ domain | slugify }}">{{ domain }}</a>
+    {% endif %}
+  {% endfor %}
+</div>
+
+{% for domain in domains %}
+
+  {% assign projects = site.projects
+    | where: "domain", domain
+    | sort: "project_date"
+    | reverse %}
+
+  {% if projects.size > 0 %}
+
+    <section class="project-domain"
+             id="{{ domain | slugify }}">
+
+      <h2>{{ domain }}</h2>
+
+      <div class="project-grid">
+
+        {% for project in projects %}
+
+          <article class="project-card">
+
+            <span class="project-date">
+              {{ project.project_date | append: "-01" | date: "%B %Y" }}
+            </span>
+
+            <h3>
+              <a href="{{ project.url | relative_url }}">
+                {{ project.title }}
+              </a>
+            </h3>
+
+            <p>{{ project.excerpt | strip_html }}</p>
+
+            <div class="project-tags">
+              {% for tag in project.tags %}
+                <span>{{ tag }}</span>
+              {% endfor %}
+            </div>
+
+            <a class="project-link"
+               href="{{ project.url | relative_url }}">
+              View project &rarr;
+            </a>
+
+          </article>
+
+        {% endfor %}
+
+      </div>
+    </section>
+
+  {% endif %}
+{% endfor %}

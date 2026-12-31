@@ -14,3 +14,12 @@ plugins:
 
 include:
   - _pages
+
+author:
+  name: "Abena Darko"
+  bio: "Engineer, researcher and lifelong learner."
+  avatar: "/monogram.svg"
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/Darben8"

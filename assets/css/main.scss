@@ -1,0 +1,30 @@
+---
+---
+
+@charset "utf-8";
+
+/* Custom colour palette */
+$background-color: #FAF7EC;
+$text-color: #3A2316;
+$primary-color: #862E38;
+
+$link-color: #862E38;
+$link-color-hover: #3A2316;
+$link-color-visited: #862E38;
+
+$masthead-link-color: #3A2316;
+$masthead-link-color-hover: #862E38;
+
+$footer-background-color: #3A2316;
+$border-color: #E3D9CD;
+
+/* Load Minimal Mistakes */
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+/* Footer text */
+.page__footer,
+.page__footer a,
+.page__footer-copyright {
+  color: #FAF7EC;
+}

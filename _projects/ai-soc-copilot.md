@@ -10,6 +10,7 @@ project_date: "2026-08"
 tags:
   - AI Security
   - Security Automation
+  - Security Operations
   - Threat Intelligence
 
 technologies:

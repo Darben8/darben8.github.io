@@ -18,6 +18,11 @@ $masthead-link-color-hover: #862E38;
 $footer-background-color: #3A2316;
 $border-color: #E3D9CD;
 
+/* Custom typography */
+$header-font-family: Georgia, "Times New Roman", serif;
+$global-font-family: -apple-system, BlinkMacSystemFont,
+  "Segoe UI", Arial, sans-serif;
+
 /* Load Minimal Mistakes */
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
 @import "minimal-mistakes";

@@ -1,7 +1,13 @@
 ---
 title: "AI SOC Investigation Copilot"
-layout: single
+layout: project-brief
 author_profile: false
+classes: wide
+read_time: false
+share: false
+related: false
+show_date: false
+
 excerpt: "An agentic AI workflow for security alert investigation, evidence collection and analyst reporting. Evidence-driven, multi-agentic AI workflow for security investigations."
 
 domain: "Security Operations & Detection"
@@ -17,13 +23,36 @@ technologies:
   - Python
   - LangGraph
   - Streamlit
+  - Pydantic
   - VirusTotal
   - AbuseIPDB
+
+github_url: "https://github.com/Darben8/Agentic-SOC-Investigation"
+article_url: "https://medium.com/@darkoabena/from-home-lab-to-agentic-soc-investigations-903828792d3f"
+
+highlights:
+  - value: "17"
+    label: "Incident evaluation scenarios"
+  - value: "4"
+    label: "Supported input types"
 ---
 
-## Overview
+## How It Works
 
-An exploration of how AI agents can support security
-operations teams by automating parts of the investigation
-process while maintaining evidence traceability and
-human oversight.
+A coordinated agent workflow processes security alerts,
+enriches indicators of compromise, evaluates evidence
+and generates structured investigation reports for
+analyst review.
+
+## What I Built
+
+- Multi-agent security investigation pipeline
+- Threat intelligence enrichment and fallback mechanisms
+- Evidence-grounded reporting and audit logging
+- Security and reliability evaluation framework
+
+## What I Learned
+Not all ai-assisted investigation results are reliable. 
+It's important to validate evidence, disclose failures and
+include measurable evaluation to build a trustworthy AI-assisted
+security workflow.

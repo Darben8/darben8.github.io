@@ -33,3 +33,112 @@ $global-font-family: -apple-system, BlinkMacSystemFont,
 .page__footer-copyright {
   color: #FAF7EC;
 }
+
+
+/* Project domain navigation */
+
+.project-domain-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.project-domain-nav a {
+  border: 1px solid #862E38;
+  border-radius: 4px;
+  padding: 0.4rem 0.7rem;
+  color: #862E38;
+  font-size: 0.75rem;
+  text-decoration: none;
+}
+
+.project-domain-nav a:hover {
+  background: #862E38;
+  color: #FAF7EC;
+}
+
+/* Domain sections */
+
+.project-domain {
+  margin: 2.5rem 0;
+  scroll-margin-top: 5rem;
+}
+
+/* Responsive project grid */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit, minmax(240px, 1fr)
+  );
+  gap: 1rem;
+}
+
+/* Individual project cards */
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border: 1px solid rgba(58, 35, 22, 0.18);
+  border-radius: 6px;
+  padding: 1.2rem;
+  background: #FAF7EC;
+  transition: border-color 0.2s;
+}
+
+.project-card:hover {
+  border-color: #862E38;
+}
+
+.project-card h3 {
+  margin: 0.5rem 0;
+  font-size: 1.1rem;
+}
+
+.project-card h3 a {
+  color: #3A2316;
+  text-decoration: none;
+}
+
+.project-card p {
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.project-date {
+  font-size: 0.7rem;
+  color: #862E38;
+}
+
+/* Project tags */
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+}
+
+.project-tags span {
+  background: rgba(134, 46, 56, 0.08);
+  color: #862E38;
+  border-radius: 3px;
+  padding: 0.2rem 0.45rem;
+  font-size: 0.65rem;
+}
+
+.project-link {
+  margin-top: auto;
+  font-size: 0.8rem;
+  color: #862E38;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Hi, I'm Abena"
-author_profile: false
+author_profile: true
 ---
 
 I am a cybersecurity professional with experience across

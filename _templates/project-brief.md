@@ -1,53 +1,47 @@
 
 ---
 title: "Project Name"
-layout: single
+layout: project-brief
 author_profile: false
-excerpt: "One-sentence description."
+classes: wide
+read_time: false
+share: false
+related: false
+show_date: false
+
+excerpt: "Brief project description."
 
 domain: "Primary Security Domain"
 project_date: "YYYY-MM"
 
 tags:
   - Related Security Domain
-  - Skill
 
 technologies:
   - Technology 1
   - Technology 2
+
+github_url: ""
+article_url: ""
+demo_url: ""
+
+highlights:
+  - value: ""
+    label: ""
+  - value: ""
+    label: ""
 ---
-
-## Overview
-
-Two or three sentences explaining the problem,
-what I built and why it matters.
-
-## Project Highlights
-
-- Measurable outcome or achievement
-- Measurable outcome or achievement
-- Technical capability demonstrated
 
 ## How It Works
 
-<!-- Insert architecture diagram, screenshot
-or other visual evidence here. -->
+Brief explanation and visual evidence.
 
-A brief explanation of the system or approach.
+## What I Built
 
-## My Contribution
+- Contribution
+- Contribution
+- Contribution
 
-- Key contribution
-- Key contribution
-- Key contribution
+## What I Learned
 
-## Reflection
-
-One or two sentences about an important
-design decision, challenge or lesson learned.
-
-## Explore Further
-
-- [Source Code](URL)
-- [Technical Article](URL)
-- [Demo or Publication](URL)
+A key engineering insight or lesson.

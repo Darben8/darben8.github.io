@@ -27,7 +27,26 @@ layout: single
     <section class="project-domain"
              id="{{ domain | slugify }}">
 
-      <h2>{{ domain }}</h2>
+      <h2 class="project-domain-heading">
+
+        {% case domain %}
+
+          {% when "Security Operations & Detection" %}
+            <i class="fas fa-bullseye" aria-hidden="true"></i>
+      
+          {% when "Security & Infrastructure Engineering" %}
+            <i class="fas fa-shield-alt" aria-hidden="true"></i>
+      
+          {% when "AI Security & Automation" %}
+            <i class="fas fa-brain" aria-hidden="true"></i>
+      
+          {% when "Security Architecture & Governance" %}
+            <i class="fas fa-network-wired" aria-hidden="true"></i>
+
+        {% endcase %}
+        <span>{{ domain }}</span>
+
+      </h2>
 
       <div class="project-grid">
 

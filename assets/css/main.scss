@@ -453,3 +453,319 @@ $global-font-family: -apple-system, BlinkMacSystemFont,
   margin-top: 1rem;
   margin-bottom: 0;
 }
+
+/* =========================
+   PROFESSIONAL HOMEPAGE
+   ========================= */
+
+#main.home-landing {
+  box-sizing: border-box;
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+/* Homepage introduction */
+
+.home-hero {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 2rem;
+  padding-bottom: 1.8rem;
+  border-bottom: 1px solid #E3D9CD;
+}
+
+/* Author profile */
+
+.home-profile img {
+  display: block;
+  width: 135px;
+  height: 135px;
+  object-fit: cover;
+  border-radius: 50%;
+  padding: 5px;
+  border: 1px solid #E3D9CD;
+  margin-bottom: 0.8rem;
+}
+
+.home-profile-name {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+}
+
+.home-profile-bio {
+  font-size: 0.8rem;
+  line-height: 1.6;
+  margin-bottom: 0.9rem;
+}
+
+.home-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.home-socials a {
+  color: #862E38;
+  font-size: 0.75rem;
+  text-decoration: none;
+}
+
+/* Professional positioning */
+
+.home-intro {
+  border-left: 1px solid #E3D9CD;
+  padding-left: 1.5rem;
+  min-width: 0;
+}
+
+.home-intro h1 {
+  font-family: Georgia, serif;
+  font-size: 1.85rem;
+  margin: 0 0 0.8rem;
+  line-height: 1.25;
+}
+
+.home-positioning {
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.home-philosophy {
+  border-left: 3px solid #862E38;
+  padding-left: 0.8rem;
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+
+.home-philosophy strong {
+  color: #862E38;
+}
+
+.home-credentials {
+  font-size: 0.7rem;
+  line-height: 1.7;
+  color: #69584B;
+}
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.home-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid #862E38;
+  border-radius: 4px;
+  padding: 0.5rem 0.8rem;
+  font-size: 0.75rem;
+  color: #862E38;
+  text-decoration: none;
+}
+
+.home-actions a.home-primary {
+  background: #862E38;
+  color: #FAF7EC;
+}
+
+/* Core capabilities */
+
+.home-capabilities {
+  margin: 1.8rem 0;
+}
+
+.home-capabilities h2,
+.home-journey h2 {
+  font-family: Georgia, serif;
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.home-section-caption {
+  font-size: 0.75rem;
+  color: #69584B;
+  margin-bottom: 1rem;
+}
+
+.home-capability-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr 1fr;
+  gap: 0.7rem;
+}
+
+.home-capability {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #862E38;
+  border-radius: 5px;
+  padding: 1rem;
+  min-width: 0;
+  color: #3A2316;
+}
+
+.home-capability h3 {
+  font-family: Georgia, serif;
+  font-size: 1.2rem;
+  margin: 0 0 0.6rem;
+  color: #862E38;
+}
+
+.home-capability p {
+  font-size: 0.8rem;
+  line-height: 1.6;
+  margin: 0 0 0.8rem;
+}
+
+.home-capability h3 i {
+  margin-right: 0.3rem;
+}
+
+/* Highlight Protect */
+
+.home-protect {
+  background: #862E38;
+  color: #FAF7EC;
+}
+
+.home-protect h3,
+.home-protect p,
+.home-protect strong,
+.home-protect span,
+.home-protect a {
+  color: #FAF7EC;
+}
+
+/* Impact metrics */
+
+.home-impact {
+  border-top: 1px solid #E3D9CD;
+  padding-top: 0.8rem;
+  margin-bottom: 0.8rem;
+}
+
+.home-protect .home-impact {
+  border-color: rgba(250, 247, 236, 0.3);
+}
+
+.home-impact strong {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 1.7rem;
+  line-height: 1.2;
+  color: #862E38;
+}
+
+.home-protect .home-impact strong {
+  color: #FAF7EC;
+}
+
+.home-impact span {
+  display: block;
+  font-size: 0.7rem;
+  margin-top: 0.4rem;
+  line-height: 1.5;
+}
+
+.home-project-link {
+  display: block;
+  margin-top: auto;
+  font-size: 0.7rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Identify & Govern */
+
+.home-govern {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2rem;
+  background: #3A2316;
+  border-radius: 5px;
+  padding: 1rem;
+  margin-top: 0.7rem;
+  color: #FAF7EC;
+}
+
+.home-govern h3 {
+  font-family: Georgia, serif;
+  font-size: 1.1rem;
+  margin: 0 0 0.5rem;
+  color: #FAF7EC;
+}
+
+.home-govern p {
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: #FAF7EC;
+  margin: 0;
+}
+
+.home-govern-links {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.5rem;
+  border-left: 1px solid rgba(250, 247, 236, 0.3);
+  padding-left: 1.2rem;
+}
+
+.home-govern-links a {
+  color: #FAF7EC;
+  font-size: 0.75rem;
+  text-decoration: underline;
+}
+
+/* Career journey */
+
+.home-journey {
+  border-top: 1px solid #E3D9CD;
+  padding-top: 1.5rem;
+}
+
+.home-journey li {
+  font-size: 0.85rem;
+  line-height: 1.7;
+  margin-bottom: 0.4rem;
+}
+
+/* Mobile layout */
+
+@media (max-width: 700px) {
+
+  .home-hero {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  .home-profile img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .home-intro {
+    border-left: none;
+    border-top: 1px solid #E3D9CD;
+    padding: 1.2rem 0 0;
+  }
+
+  .home-intro h1 {
+    font-size: 1.6rem;
+  }
+
+  .home-capability-grid,
+  .home-govern {
+    grid-template-columns: 1fr;
+  }
+
+  .home-govern-links {
+    border-left: none;
+    border-top: 1px solid rgba(250, 247, 236, 0.3);
+    padding: 0.8rem 0 0;
+  }
+}

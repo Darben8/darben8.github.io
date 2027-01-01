@@ -1,4 +1,3 @@
-
 ---
 title: "Machine Learning for Phishing URL Detection"
 layout: project-brief

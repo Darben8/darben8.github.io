@@ -50,7 +50,6 @@ prioritization through severity assessment and asset context.
 - Security-aware development practices and application review
 
 ## What I Learned
+Threat intelligence is most meaningful in the context of a given organization's assets,
+security priorities and risk tolerance.  
 
-Threat intelligence becomes more actionable when it is
-connected to organizational assets and security priorities,
-rather than presented as isolated indicators.

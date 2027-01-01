@@ -1,0 +1,70 @@
+---
+layout: single
+---
+
+{{ content }}
+
+<h2>Publications</h2>
+
+{% assign projects = site.projects
+  | sort: "project_date"
+  | reverse %}
+
+{% for project in projects %}
+
+  {% if project.publication_title %}
+
+    <article class="research-publication">
+
+      <div class="project-date">
+        {{ project.publication_venue }}
+        &middot;
+        {{ project.publication_year }}
+      </div>
+
+      <h3>{{ project.publication_title }}</h3>
+
+      {% if project.publication_authors %}
+        <p class="publication-authors">
+          {{ project.publication_authors }}
+        </p>
+      {% endif %}
+
+      <p>{{ project.excerpt | strip_html }}</p>
+
+      <div class="project-actions">
+
+        {% if project.publication_pdf %}
+          <a href="{{ project.publication_pdf | relative_url }}"
+             download>
+            <i class="fas fa-file-pdf"></i>
+            Download PDF
+          </a>
+        {% endif %}
+
+        {% if project.publication_url %}
+          <a href="{{ project.publication_url }}">
+            <i class="fas fa-external-link-alt"></i>
+            DOI
+          </a>
+        {% endif %}
+
+        {% if project.github_url %}
+          <a href="{{ project.github_url }}">
+            <i class="fab fa-github"></i>
+            Source code
+          </a>
+        {% endif %}
+
+        <a href="{{ project.url | relative_url }}">
+          <i class="fas fa-layer-group"></i>
+          View project
+        </a>
+
+      </div>
+
+    </article>
+
+  {% endif %}
+
+{% endfor %}

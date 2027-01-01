@@ -1,0 +1,51 @@
+---
+layout: default
+---
+
+<main class="sandbox-landing">
+
+  <div class="sandbox-inner">
+
+    <header class="sandbox-header">
+
+      <img class="sandbox-symbol"
+           src="{{ '/assets/images/sandbox/nea_onnim_ivory_border.svg' | relative_url }}"
+           alt="Nea Onnim Adinkra symbol">
+
+      <h1>{{ page.title }}</h1>
+
+      <p>{{ page.description }}</p>
+
+    </header>
+
+    <div class="sandbox-sections">
+
+      {% for item in page.sections %}
+
+        <a class="sandbox-section"
+           href="{{ item.url | relative_url }}">
+
+          <i class="{{ item.icon }}" aria-hidden="true"></i>
+
+          <div class="sandbox-section-text">
+            <h2>{{ item.title }}</h2>
+            <p>{{ item.description }}</p>
+          </div>
+
+          <span class="sandbox-arrow" aria-hidden="true">
+            &#8599;
+          </span>
+
+        </a>
+
+      {% endfor %}
+
+    </div>
+
+    <div class="sandbox-motto">
+      I think a singular identity isn’t very interesting, and I’m a little bit more multifaceted as a person than that. -Catherine Opie
+    </div>
+
+  </div>
+
+</main>

@@ -12,7 +12,11 @@ layout: single
     {{ page.domain }}
     {% if page.project_date %}
       &middot;
-      {{ page.project_date | append: "-01" | date: "%B %Y" }}
+      {% if page.project_date.size == 7 %}
+        {{ page.project_date | append: "-01" | date: "%B %Y" }}
+      {% else %}
+        {{ page.project_date }}
+      {% endif %}
     {% endif %}
   </div>
 

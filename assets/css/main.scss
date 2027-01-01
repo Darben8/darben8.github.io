@@ -279,3 +279,147 @@ $global-font-family: -apple-system, BlinkMacSystemFont,
   font-size: 0.9em;
   flex-shrink: 0;
 }
+
+
+/* =========================
+   SANDBOX LANDING PAGE
+   ========================= */
+
+.sandbox-landing {
+  background: #862E38;
+  color: #FAF7EC;
+  min-height: 75vh;
+  padding: 3.5rem 1.5rem;
+}
+
+.sandbox-inner {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+/* Header and Adinkra symbol */
+
+.sandbox-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.sandbox-symbol {
+  display: block;
+  width: 110px;
+  height: auto;
+  margin: 0 auto 1.2rem;
+}
+
+.sandbox-header h1 {
+  font-family: Georgia, serif;
+  font-size: 3rem;
+  font-weight: normal;
+  color: #FAF7EC;
+  margin: 0 0 0.7rem;
+}
+
+.sandbox-header p {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 420px;
+  margin: 0 auto;
+  color: #FAF7EC;
+}
+
+/* Section links */
+
+.sandbox-sections {
+  border-top: 1px solid rgba(250, 247, 236, 0.35);
+}
+
+.sandbox-section {
+  display: flex;
+  align-items: center;
+  gap: 1.3rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid rgba(250, 247, 236, 0.25);
+  color: #FAF7EC;
+  text-decoration: none;
+  transition: padding 0.2s ease, background 0.2s ease;
+}
+
+.sandbox-section > i {
+  font-size: 1.4rem;
+  width: 32px;
+  flex-shrink: 0;
+  text-align: center;
+}
+
+.sandbox-section-text {
+  flex-grow: 1;
+}
+
+.sandbox-section h2 {
+  font-family: Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: normal;
+  color: #FAF7EC;
+  margin: 0 0 0.3rem;
+  padding: 0;
+  border: none;
+}
+
+.sandbox-section p {
+  font-size: 0.85rem;
+  color: #FAF7EC;
+  margin: 0;
+}
+
+.sandbox-arrow {
+  font-size: 1.3rem;
+}
+
+/* Hover effect */
+
+.sandbox-section:hover {
+  color: #FAF7EC;
+  text-decoration: none;
+  background: rgba(250, 247, 236, 0.05);
+  padding-left: 0.6rem;
+  padding-right: 0.6rem;
+}
+
+.sandbox-section:focus-visible {
+  outline: 2px solid #FAF7EC;
+  outline-offset: 4px;
+}
+
+/* Closing motto */
+
+.sandbox-motto {
+  text-align: center;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 0.85rem;
+  margin-top: 2.5rem;
+  color: rgba(250, 247, 236, 0.8);
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+
+  .sandbox-landing {
+    padding: 2.5rem 1.2rem;
+  }
+
+  .sandbox-header h1 {
+    font-size: 2.3rem;
+  }
+
+  .sandbox-symbol {
+    width: 90px;
+  }
+
+  .sandbox-section h2 {
+    font-size: 1.25rem;
+  }
+}

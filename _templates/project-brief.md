@@ -23,6 +23,7 @@ technologies:
 
 github_url: ""
 article_url: ""
+publication_url: ""
 demo_url: ""
 
 highlights:

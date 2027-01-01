@@ -55,7 +55,11 @@ layout: single
           <article class="project-card">
 
             <span class="project-date">
-              {{ project.project_date | append: "-01" | date: "%B %Y" }}
+              {% if project.project_date.size == 7 %}
+                {{ project.project_date | append: "-01" | date: "%B %Y" }}
+              {% else %}
+                {{ project.project_date }}
+              {% endif %}
             </span>
 
             <h3>

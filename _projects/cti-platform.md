@@ -1,4 +1,3 @@
-
 ---
 title: "Cyber Threat Intelligence Platform"
 layout: project-brief

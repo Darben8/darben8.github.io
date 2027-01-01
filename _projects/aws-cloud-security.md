@@ -1,4 +1,3 @@
-
 ---
 title: "AWS Cloud Security & Governance"
 layout: project-brief

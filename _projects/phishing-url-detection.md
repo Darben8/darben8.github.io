@@ -29,7 +29,7 @@ technologies:
   - Tranco
 
 github_url: "https://github.com/Darben8/ml_url_classification"
-publication_url: "https://doi.org/10.1109/cars70730.2026.1182694"
+publication_url: "https://doi.org/10.1109/cars70730.2026.11826944"
 
 highlights:
   - value: "848K+"

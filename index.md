@@ -1,4 +1,3 @@
-
 ---
 layout: default
 title: "Prevention-first security engineering"

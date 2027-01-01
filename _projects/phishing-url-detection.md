@@ -31,6 +31,15 @@ technologies:
 github_url: "https://github.com/Darben8/ml_url_classification"
 publication_url: "https://doi.org/10.1109/cars70730.2026.11826944"
 
+publication_title: "A Four-Signal Learned Fusion for Near-Real-Time Phishing URL Detection"
+
+publication_venue: "IEEE CARS"
+
+publication_year: "2026"
+
+publication_pdf: "/assets/papers/Darko_Ampel_2026_CARS_Four-Signal-Fusion-Phishing-URL-Detection.pdf"
+publication_authors: "Abena M. Darko, Benjamin M. Ampel"
+
 highlights:
   - value: "848K+"
     label: "URLs processed"

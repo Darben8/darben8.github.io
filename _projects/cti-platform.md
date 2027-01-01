@@ -11,7 +11,7 @@ show_date: false
 
 excerpt: "A threat intelligence platform supporting threat analysis, indicator enrichment and critical asset alignment in the U.S. banking sector."
 domain: "Security Operations & Detection"
-project_date: "2026-04"
+project_date: "2026"
 
 tags:
   - Threat Intelligence

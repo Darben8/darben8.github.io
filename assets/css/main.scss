@@ -423,3 +423,33 @@ $global-font-family: -apple-system, BlinkMacSystemFont,
     font-size: 1.25rem;
   }
 }
+
+/* Research publications */
+
+.research-publication {
+  border: 1px solid rgba(58, 35, 22, 0.18);
+  border-radius: 6px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.research-publication h3 {
+  color: #3A2316;
+  margin: 0.6rem 0;
+  line-height: 1.4;
+}
+
+.research-publication p {
+  font-size: 0.9rem;
+}
+
+.publication-authors {
+  font-size: 0.8rem;
+  font-style: italic;
+  color: #862E38;
+}
+
+.research-publication .project-actions {
+  margin-top: 1rem;
+  margin-bottom: 0;
+}

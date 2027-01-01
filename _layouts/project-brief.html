@@ -60,6 +60,14 @@ layout: single
       </a>
     {% endif %}
 
+    {% if page.publication_pdf %}
+  <a href="{{ page.publication_pdf | relative_url }}"
+     download>
+    <i class="fas fa-file-pdf"></i>
+    Download PDF
+  </a>
+{% endif %}
+
   </div>
 
   {% if page.highlights %}

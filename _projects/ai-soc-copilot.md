@@ -11,7 +11,7 @@ show_date: false
 excerpt: "An agentic AI workflow for security alert investigation, evidence collection and analyst reporting. Evidence-driven, multi-agentic AI workflow for security investigations."
 
 domain: "Security Operations & Detection"
-project_date: "2026-08"
+project_date: "2026"
 
 tags:
   - AI Security

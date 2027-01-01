@@ -24,6 +24,14 @@ author:
       icon: "fab fa-fw fa-github"
       url: "https://github.com/Darben8"
 
+     - label: "Blog"
+      icon: "fab fa-fw fa-medium"
+      url: "https://medium.com/@darkoabena"
+
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/abenadarko/"
+
 collections:
   projects:
     output: true

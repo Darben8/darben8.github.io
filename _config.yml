@@ -25,7 +25,7 @@ author:
       url: "https://github.com/Darben8"
 
     - label: "Blog"
-      icon: "fab fa-fw fa-medium-m"
+      icon: "fas fa-fw fa-pen-nib"
       url: "https://medium.com/@darkoabena"
 
     - label: "LinkedIn"

@@ -22,6 +22,8 @@ tags:
 
 technologies:
   - Python
+  - PyTorch
+  - Scikit-learn
   - CatBoost
   - CharBERT
   - VirusTotal
@@ -43,8 +45,8 @@ highlights:
 
 The detection pipeline combines machine learning,
 character-level language modeling, threat intelligence
-and domain popularity signals to classify potentially
-malicious URLs.
+and domain popularity signals to classify URLs as either 
+malicious or benign.
 
 ## My Contribution
 

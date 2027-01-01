@@ -46,6 +46,13 @@ layout: single
       </a>
     {% endif %}
 
+    {% if page.publication_url %}
+      <a href="{{ page.publication_url }}">
+        <i class="fas fa-file-alt"></i>
+        Read publication
+      </a>
+    {% endif %}
+
     {% if page.demo_url %}
       <a href="{{ page.demo_url }}">
         <i class="fas fa-external-link-alt"></i>

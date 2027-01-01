@@ -1,4 +1,3 @@
-
 ---
 title: "Project Name"
 layout: project-brief

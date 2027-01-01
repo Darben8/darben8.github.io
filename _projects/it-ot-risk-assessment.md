@@ -1,4 +1,3 @@
-
 ---
 title: "IT/OT Security Risk Assessment"
 layout: project-brief

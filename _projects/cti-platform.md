@@ -9,10 +9,9 @@ share: false
 related: false
 show_date: false
 
-excerpt: "A centralized threat intelligence platform for indicator enrichment, threat correlation and analyst triage."
-
+excerpt: "A threat intelligence platform supporting threat analysis, indicator enrichment and critical asset alignment in the U.S. banking sector."
 domain: "Security Operations & Detection"
-project_date: "2026"
+project_date: "2026-04"
 
 tags:
   - Threat Intelligence
@@ -27,6 +26,8 @@ technologies:
   - Shodan
   - Ransomware.live
 
+github_url: "https://github.com/Darben8/cti_project"
+
 highlights:
   - value: "4"
     label: "Threat intelligence sources"
@@ -40,12 +41,13 @@ The platform aggregates threat intelligence from multiple
 sources, enriches indicators of compromise and supports
 prioritization through severity assessment and asset context.
 
-## What I Built
+## My Contribution
 
-- Automated threat intelligence collection and enrichment.
-- Interactive analyst-facing dashboard.
-- Threat correlation and exploratory data analysis.
-- CSV, JSON and STIX-like data exports.
+- Threat intelligence research, source selection and API integration
+- Interactive executive and analyst-facing dashboard
+- Threat correlation and exploratory data analysis
+- Ethics and data governance assessment
+- Security-aware development practices and application review
 
 ## What I Learned
 
